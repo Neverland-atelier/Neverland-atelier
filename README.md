@@ -11,15 +11,15 @@ Estudiante de secundaria y desarrollador en formación enfocado en construir her
 ![Static Badge](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ### 🚀 Proyectos Destacados
-**[buglens-reproducer](https://github.com/marketplace/actions/buglens-ai-bug-reproducer-auto-pr)** *(Publicada en GitHub Marketplace)* — GitHub Action impulsada por IA (Gemini con salida JSON estructurada) que analiza *Issues* en lenguaje natural, sintetiza y ejecuta pruebas unitarias aisladas (`pytest` / `node:test`), clasifica reportes y abre *Pull Requests* con parches de código automáticamente.
+* **[buglens-reproducer](https://github.com/marketplace/actions/buglens-ai-bug-reproducer-auto-pr)** *(Publicada en GitHub Marketplace)* — GitHub Action impulsada por IA (Gemini con salida JSON estructurada) que analiza *Issues* en lenguaje natural, sintetiza y ejecuta pruebas unitarias aisladas (`pytest` / `node:test`), clasifica reportes y abre *Pull Requests* con parches de código automáticamente.
 
-**[I-LAND Editorial](https://i-land.nekoweb.org/)** — Plataforma web editorial y e-commerce interactivo construido en Vanilla JS, HTML5 y CSS3 con estética de revista de alta moda y arquitectura bilingüe (`ES/EN`):
+* **[I-LAND Editorial](https://i-land.nekoweb.org/)** — Plataforma web editorial y e-commerce interactivo construido en Vanilla JS, HTML5 y CSS3 con estética de revista de alta moda y arquitectura bilingüe (`ES/EN`):
   * **[Portada (`Beauty & Power — I-LAND`)](https://i-land.nekoweb.org/)**: Maquetación editorial estilo *Vogue*, portadas diseñadas a medida y reproductor ambiental.
   * **[Música (`Uncensored|I-LAND`)](https://i-land.nekoweb.org/musica.html)**: Discografía conceptual narrada como novelas divididas por actos con audio integrado.
   * **[Exclusiva (`Privilege|I-LAND`)](https://i-land.nekoweb.org/Integrantes.html)**: Portafolios visuales por integrante con trípticos fotográficos y sistema de membresía simulada (*I-LAND PRIVÉ*).
   * **[Tienda (`Obsessions|I-LAND`)](https://i-land.nekoweb.org/tienda.html)**: E-commerce funcional con carrito deslizante, checkout multi-paso y seguimiento dinámico de órdenes.
 
-**[lucid-feynman](https://pypi.org/project/lucid-feynman/)** (`pip install lucid-feynman`) — Tutor de estudio interactivo en CLI impulsado por Gemini. Indexa documentos PDF/TXT con citas verificables por página (`Modo Estricto`), genera árboles conceptuales en terminal, evalúa comprensión activa mediante la Técnica Feynman y programa repasos con repetición espaciada (`SM-2` sobre `SQLite`).
+* **[lucid-feynman](https://pypi.org/project/lucid-feynman/)** (`pip install lucid-feynman`) — Tutor de estudio interactivo en CLI impulsado por Gemini. Indexa documentos PDF/TXT con citas verificables por página (`Modo Estricto`), genera árboles conceptuales en terminal, evalúa comprensión activa mediante la Técnica Feynman y programa repasos con repetición espaciada (`SM-2` sobre `SQLite`).
 
 ### ⚙️ Enfoque Técnico
 
