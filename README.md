@@ -1,13 +1,14 @@
-Hola, soy Neverland-atelier 👋
+### Hola, soy Neverland-atelier 👋
 
 Estudiante de secundaria y desarrollador en formación enfocado en construir herramientas de automatización, flujos CI/CD, inteligencia artificial aplicada y experiencias web.
+![Python](https://shields.io)
+![JavaScript](https://shields.io)
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![GitHub Actions](https://shields.io)
+![Google Gemini](https://shields.io)
 
-
-
-
-
-
-🚀 Proyectos Destacados
+### 🚀 Proyectos Destacados
 
 • buglens-reproducer — GitHub Action impulsada por IA (Gemini) que analiza Issues en lenguaje natural, sintetiza y ejecuta pruebas unitarias aisladas (pytest / node:test), clasifica reportes y abre Pull Requests con parches de código automáticamente.
 • I-LAND Editorial — Plataforma web interactiva con estética de revista editorial de moda y cultura inspirada en I-DLE, diseñada con arquitectura bilingüe (ES/EN), galerías visuales, reproductor integrado y navegación dinámica.
