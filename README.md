@@ -1,6 +1,14 @@
 ### Hola, soy Neverland-atelier 👋
 
 Estudiante de secundaria y desarrollador en formación enfocado en construir herramientas de automatización, flujos CI/CD, inteligencia artificial aplicada y experiencias web.
+### 🛠️ Stack Tecnológico
+
+![Python](https://shields.io)
+![JavaScript](https://shields.io)
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![GitHub Actions](https://shields.io)
+![Google Gemini](https://shields.io)
 
 ### 🚀 Proyectos Destacados
 
