@@ -13,8 +13,8 @@ Estudiante de secundaria y desarrollador en formación enfocado en construir her
 ### 🚀 Proyectos Destacados
 
 - **[buglens-reproducer](https://github.com)** — *GitHub Action* impulsada por IA (Gemini) que analiza *Issues* en lenguaje natural, sintetiza y ejecuta pruebas unitarias aisladas (`pytest` / `node:test`), clasifica reportes y abre Pull Requests con parches de código automáticamente.
-- **[I-LAND Editorial](https://nekoweb.org)** — Plataforma web interactiva con estética de revista editorial de moda y cultura inspirada en I-DLE, diseñada con arquitectura bilingüe (`ES/EN`), galerías visuales, reproductor integrado y navegación dinámica.
-- **[lucid-feynman](https://pypi.org)** — Paquete publicado en **PyPI** desarrollado en Python (disponible vía `pip install lucid-feynman`).
+- **[I-LAND Editorial](https://i-land.nekoweb.org/)** — Plataforma web interactiva con estética de revista editorial de moda y cultura inspirada en I-DLE, diseñada con arquitectura bilingüe (`ES/EN`), galerías visuales, reproductor integrado y navegación dinámica.
+- **[lucid-feynman](https://pypi.org/project/lucid-feynman/)** — Paquete publicado en **PyPI** desarrollado en Python (disponible vía `pip install lucid-feynman`).
 
 ### ⚙️ Enfoque Técnico
 
@@ -24,5 +24,5 @@ Estudiante de secundaria y desarrollador en formación enfocado en construir her
 
 ### 🌐 Enlaces
 
-- **Web Principal:** [i-land.nekoweb.org](https://nekoweb.org)
-- **PyPI:** [pypi.org/project/lucid-feynman](https://pypi.org)
+- **Web Principal:** [i-land.nekoweb.org](https://i-land.nekoweb.org/)
+- **PyPI:** [pypi.org/project/lucid-feynman](https://pypi.org/project/lucid-feynman/)
