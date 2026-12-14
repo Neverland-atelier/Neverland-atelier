@@ -13,7 +13,7 @@ Estudiante de secundaria y desarrollador en formación enfocado en construir her
 ### 🚀 Proyectos Destacados
 * **[buglens-reproducer](https://github.com/marketplace/actions/buglens-ai-bug-reproducer-auto-pr)** *(Publicada en GitHub Marketplace)* — GitHub Action impulsada por IA (Gemini con salida JSON estructurada) que analiza *Issues* en lenguaje natural, sintetiza y ejecuta pruebas unitarias aisladas (`pytest` / `node:test`), clasifica reportes y abre *Pull Requests* con parches de código automáticamente.
 
-* **[I-LAND Editorial](https://i-land.nekoweb.org/)** — Plataforma web editorial y e-commerce interactivo construido en Vanilla JS, HTML5 y CSS3 con estética de revista de alta moda y arquitectura bilingüe (`ES/EN`):
+* **[I-LAND: Bienvenidos a Neverland](https://i-land.nekoweb.org/)** — Plataforma web editorial y e-commerce interactivo construido en Vanilla JS, HTML5 y CSS3 con estética de revista de alta moda y arquitectura bilingüe (`ES/EN`):
   * **[Portada (`Beauty & Power — I-LAND`)](https://i-land.nekoweb.org/)**: Maquetación editorial estilo *Vogue*, portadas diseñadas a medida y reproductor ambiental.
   * **[Música (`Uncensored|I-LAND`)](https://i-land.nekoweb.org/musica.html)**: Discografía conceptual narrada como novelas divididas por actos con audio integrado.
   * **[Exclusiva (`Privilege|I-LAND`)](https://i-land.nekoweb.org/Integrantes.html)**: Portafolios visuales por integrante con trípticos fotográficos y sistema de membresía simulada (*I-LAND PRIVÉ*).
