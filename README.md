@@ -1,12 +1,6 @@
 ### Hola, soy Neverland-atelier 👋
 
 Estudiante de secundaria y desarrollador en formación enfocado en construir herramientas de automatización, flujos CI/CD, inteligencia artificial aplicada y experiencias web.
-![Python](https://shields.io)
-![JavaScript](https://shields.io)
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![GitHub Actions](https://shields.io)
-![Google Gemini](https://shields.io)
 
 ### 🚀 Proyectos Destacados
 
@@ -14,13 +8,13 @@ Estudiante de secundaria y desarrollador en formación enfocado en construir her
 • I-LAND Editorial — Plataforma web interactiva con estética de revista editorial de moda y cultura inspirada en I-DLE, diseñada con arquitectura bilingüe (ES/EN), galerías visuales, reproductor integrado y navegación dinámica.
 • lucid-feynman — Paquete publicado en PyPI desarrollado en Python (disponible vía pip install lucid-feynman).
 
-⚙️ Enfoque Técnico
+### ⚙️ Enfoque Técnico
 
 • Automatización e IA: Diseño de flujos CI/CD que integran modelos de lenguaje con salida estructurada (JSON) para tareas de ingeniería de software.
 • Calidad y Testing: Validación automatizada de código y detección de errores críticos (condiciones de carrera, manejo de excepciones y validación de bordes).
 • Desarrollo Web y UI: Creación de interfaces editoriales con identidad visual marcada, interactividad en JavaScript puro y atención al detalle estético.
 
-🌐 Enlaces
+### 🌐 Enlaces
 
-• Web Principal: i-land.nekoweb.org
-• PyPI: pypi.org/project/lucid-feynman
+- **Web Principal:** [i-land.nekoweb.org](https://nekoweb.org)
+- **PyPI:** [pypi.org/project/lucid-feynman](https://pypi.org)
