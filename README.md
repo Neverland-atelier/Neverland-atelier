@@ -4,6 +4,8 @@ Estudiante de secundaria y desarrollador en formación enfocado en construir her
 
 ### 🛠️ Stack Tecnológico
 ![Static Badge](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Static Badge](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black%20)
+
 
 ### 🚀 Proyectos Destacados
 
