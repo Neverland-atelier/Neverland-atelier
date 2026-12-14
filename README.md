@@ -3,8 +3,7 @@
 Estudiante de secundaria y desarrollador en formación enfocado en construir herramientas de automatización, flujos CI/CD, inteligencia artificial aplicada y experiencias web.
 
 ### 🛠️ Stack Tecnológico
-
-![Python]( + https://shields.io + )
+![Static Badge](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 ### 🚀 Proyectos Destacados
 
