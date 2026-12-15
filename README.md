@@ -4,7 +4,7 @@ Estudiante de secundaria y desarrollador en formación enfocado en construir her
 
 ### 🛠️ Stack Tecnológico
 ![Static Badge](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Static Badge](https://img.shields.io/badge/Z3_SMT-005596?style=for-the-badge&logo=wolframmathematic&logoColor=white)
+![Static Badge](https://img.shields.io/badge/Z3_SMT-005596?style=for-the-badge&logo=sympy%20&logoColor=white)
 ![Static Badge](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black%20)
 ![Static Badge](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Static Badge](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
