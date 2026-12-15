@@ -30,6 +30,7 @@ Estudiante de secundaria y desarrollador en formación enfocado en construir her
 - **Automatización e IA:** Diseño de flujos CI/CD que integran modelos de lenguaje con salida estructurada (JSON) para tareas de ingeniería de software.
 - **Calidad y Testing:** Validación automatizada de código y detección de errores críticos (condiciones de carrera, manejo de excepciones y validación de bordes).
 - **Desarrollo Web y UI:** Creación de interfaces editoriales con identidad visual marcada, interactividad en JavaScript puro y atención al detalle estético.
+* **Métodos Formales y Verificación Simbólica:** Demostración matemática de teoremas con Z3 SMT, análisis de árboles de sintaxis abstracta (AST) y reparación automática de programas en bucle cerrado (CEGIS).
 
 ### 🌐 Enlaces
 
