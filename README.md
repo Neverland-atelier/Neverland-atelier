@@ -4,6 +4,7 @@ Estudiante de secundaria y desarrollador en formación enfocado en construir her
 
 ### 🛠️ Stack Tecnológico
 ![Static Badge](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Static Badge](https://img.shields.io/badge/%20Z3)
 ![Static Badge](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black%20)
 ![Static Badge](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Static Badge](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -11,6 +12,9 @@ Estudiante de secundaria y desarrollador en formación enfocado en construir her
 ![Static Badge](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ### 🚀 Proyectos Destacados
+
+* **[axioma-verify](https://github.com/marketplace/actions/axioma-neuro-symbolic-formal-verifier)** *(Verificación Formal y Síntesis de Programas)* — Motor de auditoría matemática en bucle cerrado (**CEGIS**) impulsado por **Z3 SMT** y análisis simbólico de AST en Python. Demuestra formalmente vulnerabilidades (`ZeroDivisionError`, violaciones de contratos `@ensures`), sintetiza parches algebraicos exactos, dibuja el Grafo de Ejecución Simbólica (**Mermaid**) y re-verifica el código mutado hasta certificar `UNSAT` (0 bugs posibles) en `<100 ms`.
+
 * **[buglens-reproducer](https://github.com/marketplace/actions/buglens-ai-bug-reproducer-auto-pr)** *(Publicada en GitHub Marketplace)* — GitHub Action impulsada por IA (Gemini con salida JSON estructurada) que analiza *Issues* en lenguaje natural, sintetiza y ejecuta pruebas unitarias aisladas (`pytest` / `node:test`), clasifica reportes y abre *Pull Requests* con parches de código automáticamente.
 
 * **[I-LAND: Bienvenidos a Neverland](https://nekoweb.org)** — Plataforma web editorial y e-commerce interactivo construido en Vanilla JS, HTML5 y CSS3 con estética de revista de alta moda y arquitectura bilingüe (`ES/EN`):
