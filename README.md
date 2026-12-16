@@ -21,7 +21,7 @@ Estudiante de secundaria y desarrollador en formación enfocado en construir her
 
 * **[lucid-feynman](https://pypi.org/project/lucid-feynman/)** - Tutor de estudio en terminal impulsado por Gemini con citas verificables por página, Técnica Feynman y repetición espaciada.
 
-###Enfoque Técnico
+### Enfoque Técnico
 
 - **Automatización e IA:** Diseño de flujos CI/CD que integran modelos de lenguaje con salida estructurada (JSON) para tareas de ingeniería de software.
 - **Calidad y Testing:** Validación automatizada de código y detección de errores críticos (condiciones de carrera, manejo de excepciones y validación de bordes).
