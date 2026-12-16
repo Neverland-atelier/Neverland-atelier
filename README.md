@@ -11,7 +11,7 @@ Estudiante de secundaria y desarrollador en formación enfocado en construir her
 ![Static Badge](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![Static Badge](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
 
-### 🚀 Proyectos Destacados
+### Proyectos Destacados
 
 * **[axioma-verify](https://github.com/marketplace/actions/axioma-neuro-symbolic-formal-verifier)** — Motor de verificación formal y síntesis de programas en Python impulsado por Z3 SMT y análisis AST que detecta errores y genera parches verificados en <100 ms.
 
@@ -20,7 +20,8 @@ Estudiante de secundaria y desarrollador en formación enfocado en construir her
 * **[I-LAND: Bienvenidos a Neverland](https://i-land.nekoweb.org/)** — Plataforma web editorial y e-commerce en Vanilla JS con arquitectura bilingüe (ES/EN). Secciones: Beauty & Power · Uncensored · Privilege · Obsessions.
 
 * **[lucid-feynman](https://pypi.org/project/lucid-feynman/)** - Tutor de estudio en terminal impulsado por Gemini con citas verificables por página, Técnica Feynman y repetición espaciada.
-### ⚙️ Enfoque Técnico
+
+###Enfoque Técnico
 
 - **Automatización e IA:** Diseño de flujos CI/CD que integran modelos de lenguaje con salida estructurada (JSON) para tareas de ingeniería de software.
 - **Calidad y Testing:** Validación automatizada de código y detección de errores críticos (condiciones de carrera, manejo de excepciones y validación de bordes).
