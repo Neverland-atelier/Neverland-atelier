@@ -17,9 +17,9 @@ Estudiante de secundaria y desarrollador en formación enfocado en construir her
 
 * **[buglens-reproducer](https://github.com/marketplace/actions/buglens-ai-bug-reproducer-auto-pr)** —GitHub Action con Gemini que analiza Issues, ejecuta pruebas aisladas y abre Pull Requests con parches automáticos.
 
-* **[I-LAND: Bienvenidos a Neverland](https://nekoweb.org)** — Plataforma web editorial y e-commerce en Vanilla JS con arquitectura bilingüe (ES/EN). Secciones: Beauty & Power · Uncensored · Privilege · Obsessions.
+* **[I-LAND: Bienvenidos a Neverland](https://i-land.nekoweb.org/)** — Plataforma web editorial y e-commerce en Vanilla JS con arquitectura bilingüe (ES/EN). Secciones: Beauty & Power · Uncensored · Privilege · Obsessions.
 
-* **[lucid-feynman](https://pypi.org/project/lucid-feynman/)** Tutor de estudio en terminal impulsado por Gemini con citas verificables por página, Técnica Feynman y repetición espaciada.
+* **[lucid-feynman](https://pypi.org/project/lucid-feynman/)** - Tutor de estudio en terminal impulsado por Gemini con citas verificables por página, Técnica Feynman y repetición espaciada.
 ### ⚙️ Enfoque Técnico
 
 - **Automatización e IA:** Diseño de flujos CI/CD que integran modelos de lenguaje con salida estructurada (JSON) para tareas de ingeniería de software.
