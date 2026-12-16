@@ -31,4 +31,4 @@ Estudiante de secundaria y desarrollador en formación enfocado en construir her
 
 - **Web Principal:** [i-land.nekoweb.org](https://i-land.nekoweb.org/)
 - **PyPI:** [pypi.org/project/lucid-feynman](https://pypi.org/project/lucid-feynman/)
-- **GitHub Marketplace:** [https://github.com/marketplace/actions/buglens-ai-bug-reproducer-auto-pr](https://github.com/marketplace/actions/buglens-ai-bug-reproducer-auto-pr)]
+- **GitHub Marketplace:** [https://github.com/marketplace/actions/buglens-ai-bug-reproducer-auto-pr](https://github.com/marketplace/actions/buglens-ai-bug-reproducer-auto-pr)
